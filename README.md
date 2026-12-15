@@ -1,3 +1,3 @@
 # Random-Python-Projects
-** Repo for random python projects. **
+**Repo for random python projects.**
 
